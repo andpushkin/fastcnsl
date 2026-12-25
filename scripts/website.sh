@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the website, https://andrewpushkin.github.io/fastcnsl/, from
+# Builds the website, https://andpushkin.github.io/fastcnsl/, from
 # website/index.html. CI runs it on every release and publishes the result
 # on GitHub Pages next to the apt and rpm repositories (job repos in
 # .github/workflows/build.yml). `make website` builds it for a look.

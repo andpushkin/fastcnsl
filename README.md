@@ -1,6 +1,6 @@
 # fastcnsl
 
-[![Build](https://github.com/andrewpushkin/fastcnsl/actions/workflows/build.yml/badge.svg)](https://github.com/andrewpushkin/fastcnsl/actions/workflows/build.yml)
+[![Build](https://github.com/andpushkin/fastcnsl/actions/workflows/build.yml/badge.svg)](https://github.com/andpushkin/fastcnsl/actions/workflows/build.yml)
 
 A fast terminal for Windows, Linux and macOS. It marks every search match
 on screen the way Notepad++ does, colours source code you `cat`, shows when
@@ -13,15 +13,15 @@ files.
 
 | Platform | Download |
 |---|---|
-| Windows (x64) | [installer](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-x86_64-setup.exe) or [portable zip](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-x86_64.zip) |
-| Windows (ARM) | [installer](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-arm64-setup.exe) or [portable zip](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-arm64.zip) |
-| macOS (Apple Silicon) | [fastcnsl-macos-arm64.dmg](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-macos-arm64.dmg) |
-| Linux: Debian, Ubuntu | [fastcnsl-linux-x86_64.deb](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-linux-x86_64.deb), or the [apt repository](#debian-ubuntu) for automatic updates |
-| Linux: Fedora, RHEL, openSUSE | [fastcnsl-linux-x86_64.rpm](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-linux-x86_64.rpm), or the [rpm repository](#fedora-rhel) for automatic updates |
-| Linux: any distribution | [fastcnsl-linux-x86_64.AppImage](https://github.com/andrewpushkin/fastcnsl/releases/latest/download/fastcnsl-linux-x86_64.AppImage) |
+| Windows (x64) | [installer](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-x86_64-setup.exe) or [portable zip](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-x86_64.zip) |
+| Windows (ARM) | [installer](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-arm64-setup.exe) or [portable zip](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-windows-arm64.zip) |
+| macOS (Apple Silicon) | [fastcnsl-macos-arm64.dmg](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-macos-arm64.dmg) |
+| Linux: Debian, Ubuntu | [fastcnsl-linux-x86_64.deb](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-linux-x86_64.deb), or the [apt repository](#debian-ubuntu) for automatic updates |
+| Linux: Fedora, RHEL, openSUSE | [fastcnsl-linux-x86_64.rpm](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-linux-x86_64.rpm), or the [rpm repository](#fedora-rhel) for automatic updates |
+| Linux: any distribution | [fastcnsl-linux-x86_64.AppImage](https://github.com/andpushkin/fastcnsl/releases/latest/download/fastcnsl-linux-x86_64.AppImage) |
 
 New builds come out often. See [what changed](CHANGELOG.md) or download an
-[older build](https://github.com/andrewpushkin/fastcnsl/releases). Each
+[older build](https://github.com/andpushkin/fastcnsl/releases). Each
 release lists the SHA-256 of every file in `SHA256SUMS`.
 
 ## Install
@@ -70,8 +70,8 @@ Add the apt repository and install, so fastcnsl updates with the rest of
 the system:
 
 ```sh
-curl -fsSL https://andrewpushkin.github.io/fastcnsl/apt/fastcnsl.gpg | sudo tee /usr/share/keyrings/fastcnsl.gpg >/dev/null
-curl -fsSL https://andrewpushkin.github.io/fastcnsl/apt/fastcnsl.sources | sudo tee /etc/apt/sources.list.d/fastcnsl.sources >/dev/null
+curl -fsSL https://andpushkin.github.io/fastcnsl/apt/fastcnsl.gpg | sudo tee /usr/share/keyrings/fastcnsl.gpg >/dev/null
+curl -fsSL https://andpushkin.github.io/fastcnsl/apt/fastcnsl.sources | sudo tee /etc/apt/sources.list.d/fastcnsl.sources >/dev/null
 sudo apt update && sudo apt install fastcnsl
 ```
 
@@ -90,7 +90,7 @@ sudo rm -f /etc/apt/sources.list.d/fastcnsl.sources /usr/share/keyrings/fastcnsl
 #### Fedora, RHEL
 
 ```sh
-sudo curl -fsSL -o /etc/yum.repos.d/fastcnsl.repo https://andrewpushkin.github.io/fastcnsl/rpm/fastcnsl.repo
+sudo curl -fsSL -o /etc/yum.repos.d/fastcnsl.repo https://andpushkin.github.io/fastcnsl/rpm/fastcnsl.repo
 sudo dnf install fastcnsl
 ```
 
@@ -105,7 +105,7 @@ To remove: `sudo dnf remove fastcnsl && sudo rm /etc/yum.repos.d/fastcnsl.repo`.
 #### openSUSE
 
 ```sh
-sudo zypper addrepo https://andrewpushkin.github.io/fastcnsl/rpm/fastcnsl.repo
+sudo zypper addrepo https://andpushkin.github.io/fastcnsl/rpm/fastcnsl.repo
 sudo zypper refresh
 sudo zypper install fastcnsl
 ```

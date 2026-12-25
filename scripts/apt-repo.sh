@@ -22,7 +22,7 @@ OUT="${1:?usage: apt-repo.sh <out-dir> <file.deb>...}"
 shift
 [[ $# -gt 0 ]] || { echo "error: no .deb files given" >&2; exit 1; }
 
-URL="${APT_REPO_URL:-https://andrewpushkin.github.io/fastcnsl/apt}"
+URL="${APT_REPO_URL:-https://andpushkin.github.io/fastcnsl/apt}"
 SUITE=stable
 COMPONENT=main
 ARCH=amd64
@@ -91,7 +91,7 @@ curl -fsSL $URL/fastcnsl.sources | sudo tee /etc/apt/sources.list.d/fastcnsl.sou
 sudo apt update
 sudo apt install fastcnsl</pre>
 <p>Signing key fingerprint: <code>$FPR</code></p>
-<p>Source: <a href="https://github.com/andrewpushkin/fastcnsl">github.com/andrewpushkin/fastcnsl</a></p>
+<p>Source: <a href="https://github.com/andpushkin/fastcnsl">github.com/andpushkin/fastcnsl</a></p>
 EOF
 
 echo "apt repository for fastcnsl $VERSION -> $OUT (key $FPR)"

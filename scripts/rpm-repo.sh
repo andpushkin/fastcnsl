@@ -22,7 +22,7 @@ OUT="${1:?usage: rpm-repo.sh <out-dir> <file.rpm>...}"
 shift
 [[ $# -gt 0 ]] || { echo "error: no .rpm files given" >&2; exit 1; }
 
-URL="${RPM_REPO_URL:-https://andrewpushkin.github.io/fastcnsl/rpm}"
+URL="${RPM_REPO_URL:-https://andpushkin.github.io/fastcnsl/rpm}"
 FPR=$(gpg --batch --with-colons --list-secret-keys ${GPG_KEY_ID:-} 2>/dev/null | awk -F: '$1 == "fpr" { print $10; exit }')
 [[ -n "$FPR" ]] || { echo "error: no gpg secret key to sign with" >&2; exit 1; }
 
@@ -75,7 +75,7 @@ sudo dnf install fastcnsl</pre>
 sudo zypper refresh
 sudo zypper install fastcnsl</pre>
 <p>Signing key fingerprint: <code>$FPR</code></p>
-<p>Source: <a href="https://github.com/andrewpushkin/fastcnsl">github.com/andrewpushkin/fastcnsl</a></p>
+<p>Source: <a href="https://github.com/andpushkin/fastcnsl">github.com/andpushkin/fastcnsl</a></p>
 EOF
 
 echo "rpm repository for fastcnsl $VERSION -> $OUT (key $FPR)"
