@@ -4,7 +4,7 @@ Notable changes to fastcnsl, newest first. Versions are
 `0.1.<number of commits>`, so they are not consecutive here: only the tagged
 releases have a section.
 
-## Unreleased
+## 0.1.235 (2026-12-27)
 
 - **Autopilot is now always on** and its switch is gone: for every message you
   send in the chat, the AI can run commands in that terminal. Press **Stop** or
