@@ -39,7 +39,7 @@ make clean
 
 The README's screenshots in `docs/` come from `make screenshot`.
 
-The website, <https://andrewpushkin.github.io/fastcnsl/>, is the single
+The website, <https://andpushkin.github.io/fastcnsl/>, is the single
 file `website/index.html`. `scripts/website.sh` fills in the version and
 copies the screenshots from `docs/`; each release publishes it on GitHub
 Pages together with the apt and rpm repositories. Its speed charts repeat

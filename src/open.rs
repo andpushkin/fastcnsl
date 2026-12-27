@@ -119,7 +119,7 @@ mod tests {
 
     #[test]
     fn urls_go_to_windows_unchanged() {
-        let url = OsStr::new("https://github.com/andrewpushkin/fastcnsl");
+        let url = OsStr::new("https://github.com/andpushkin/fastcnsl");
         assert_eq!(windows_path(url).as_deref(), Some(url));
     }
 

@@ -46,7 +46,7 @@ appimage)
     # Update information for AppImageUpdate, Gear Lever and AppImageLauncher:
     # the latest GitHub release's fastcnsl-linux-x86_64.AppImage.zsync,
     # which CI makes for the fixed-name copy it uploads.
-    UPDATE_INFO="${APPIMAGE_UPDATE_INFO-gh-releases-zsync|andrewpushkin|fastcnsl|latest|fastcnsl-linux-x86_64.AppImage.zsync}"
+    UPDATE_INFO="${APPIMAGE_UPDATE_INFO-gh-releases-zsync|andpushkin|fastcnsl|latest|fastcnsl-linux-x86_64.AppImage.zsync}"
     ARCH=x86_64 appimagetool --no-appstream --runtime-file /opt/appimage-runtime-x86_64 \
         ${UPDATE_INFO:+--updateinformation "$UPDATE_INFO"} "$APPDIR" "$OUT"
     # appimagetool also writes a .zsync into the current directory. It names
