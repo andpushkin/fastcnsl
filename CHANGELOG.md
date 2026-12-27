@@ -4,6 +4,21 @@ Notable changes to fastcnsl, newest first. Versions are
 `0.1.<number of commits>`, so they are not consecutive here: only the tagged
 releases have a section.
 
+## Unreleased
+
+- **Autopilot is now always on** and its switch is gone: for every message you
+  send in the chat, the AI can run commands in that terminal. Press **Stop** or
+  Esc in the chat, or type in the terminal, to stop it.
+- Full screen: F11 (Ctrl+Cmd+F on macOS) or ⋮ → Full screen.
+- With the tabs down the left side there is no bar across the window any more,
+  so the terminal reaches the top. ⋮ and the window buttons are in a small box
+  in the top-right corner (top left on macOS); drag the window by the row above
+  the list.
+- The project moved to <https://github.com/andpushkin/fastcnsl>. If you installed
+  from the apt or rpm repository, set it up again with the commands in the
+  README: the old address no longer works.
+- Bug fixes.
+
 ## 0.1.223 (2026-12-17)
 
 - New Options window: pages in a sidebar with a search box, switches,
